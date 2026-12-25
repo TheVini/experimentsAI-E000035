@@ -1,0 +1,20 @@
+{
+  "title": "E000035: Lion against AdamW with ternary weights in a small character-level transformer",
+  "upload_type": "dataset",
+  "description": "Lion updates weights by the sign of an interpolated momentum, which looks compatible with ternary weights, and no work was found that trains ternary weights with it. We compared Lion with AdamW in a 4-layer character transformer with ternary (absmean, straight-through) hidden weights and in full precision, each optimizer tuned separately with 12 independent trials as long as the final run, the best 3 confirmed on two more tuning seeds, and 10 final seeds. With ternary weights Lion is worse than AdamW by +0.0225 nats/char (95% CI [+0.0128, +0.0323], d = 2.16, Holm p = 0.0003); in full precision the difference is inconclusive (-0.0110, CI [-0.0247, +0.0027]). Neither optimizer diverged. The ternary penalty is +0.0424 with AdamW and +0.0760 with Lion. Code in this record is released under the MIT License; text and results under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Gomes de Barros, Vinicius",
+      "orcid": "0009-0008-5124-9603"
+    }
+  ],
+  "keywords": [
+    "Lion",
+    "ternary weights",
+    "optimizers",
+    "negative results"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25"
+}

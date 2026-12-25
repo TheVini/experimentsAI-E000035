@@ -1,0 +1,10 @@
+fp_lion 0 {'loss': 1.5732507113752694, 'train_seconds': 64.58951280199108, 'diverged': False}
+fp_lion 1 {'loss': 1.5978343393610812, 'train_seconds': 63.92288974999974, 'diverged': False}
+fp_lion 2 {'loss': 1.5760012045673941, 'train_seconds': 83.01635163200262, 'diverged': False}
+fp_lion 3 {'loss': 1.5868185459882362, 'train_seconds': 81.21846021300007, 'diverged': False}
+fp_lion 4 {'loss': 1.5669228389345367, 'train_seconds': 80.9700731930061, 'diverged': False}
+fp_lion 5 {'loss': 1.5718350114493536, 'train_seconds': 80.82899971299048, 'diverged': False}
+fp_lion 6 {'loss': 1.5642668274627334, 'train_seconds': 83.55650475498987, 'diverged': False}
+fp_lion 7 {'loss': 1.5627906887010596, 'train_seconds': 57.95352594400174, 'diverged': False}
+fp_lion 8 {'loss': 1.5399161854009518, 'train_seconds': 50.32445451398962, 'diverged': False}
+fp_lion 9 {'loss': 1.5594868627087823, 'train_seconds': 51.61018740199506, 'diverged': False}

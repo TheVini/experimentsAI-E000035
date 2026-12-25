@@ -1,0 +1,23 @@
+# Tuning protocol fixed before the first run (E000035): the r2 protocol of E000061 and E000033.
+# Per arm: 12 random-search trials with INDEPENDENT draws (rng seeded by sampler_seed and crc32(arm)), tuning as long as the final run (3000 steps),
+# best 3 trials re-run with tuning seeds 1001 and 1002, winner = lowest mean validation loss over its 3 tuning seeds, then 10 final seeds on the test split.
+sampler_seed: 20261227
+n_trials: 12
+steps_tune: 3000
+steps_final: 3000
+tune_seed: 1000
+confirm_top: 3
+confirm_seeds: [1001, 1002]
+batch_size: 64
+context: 128
+warmup_frac: 0.05
+final_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+space:
+  adamw: {lr: [1.0e-4, 1.0e-2], wd: [1.0e-3, 3.0e-1], beta2: [0.9, 0.999]}
+  lion:  {lr: [3.0e-5, 3.0e-3], wd: [1.0e-2, 1.0],   beta2: [0.9, 0.99]}      # ranges of E000005
+arms:
+  tern_adamw: "ternary hidden weights, AdamW (baseline)"
+  tern_lion: "ternary hidden weights, Lion (treatment)"
+  fp_adamw: "full precision, AdamW"
+  fp_lion: "full precision, Lion"
+failed_loss: 3.0      # test loss above this (about unigram level, 3.3 nats/char) counts as "failed to train"; non-finite loss counts as diverged

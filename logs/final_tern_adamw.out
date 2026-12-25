@@ -1,0 +1,10 @@
+tern_adamw 0 {'loss': 1.6188764900996768, 'train_seconds': 62.293185581002035, 'diverged': False}
+tern_adamw 1 {'loss': 1.614819125471444, 'train_seconds': 61.49814490300196, 'diverged': False}
+tern_adamw 2 {'loss': 1.6285047859981143, 'train_seconds': 58.667325340007665, 'diverged': False}
+tern_adamw 3 {'loss': 1.6387184581537357, 'train_seconds': 58.11822137699346, 'diverged': False}
+tern_adamw 4 {'loss': 1.6282099756701238, 'train_seconds': 58.90917329599324, 'diverged': False}
+tern_adamw 5 {'loss': 1.6161168065564386, 'train_seconds': 59.53917800000636, 'diverged': False}
+tern_adamw 6 {'loss': 1.6334914634967672, 'train_seconds': 59.99283612301224, 'diverged': False}
+tern_adamw 7 {'loss': 1.603924648241065, 'train_seconds': 59.1661881100008, 'diverged': False}
+tern_adamw 8 {'loss': 1.619250540897764, 'train_seconds': 59.33937789099582, 'diverged': False}
+tern_adamw 9 {'loss': 1.6315657692394037, 'train_seconds': 59.76397819998965, 'diverged': False}

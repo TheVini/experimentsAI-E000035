@@ -1,0 +1,6 @@
+arm: fp_adamw
+beta2: 0.922158042336458
+lr: 0.005684043556501701
+trial: 8
+val_loss_mean_of_3_tuning_seeds: 1.4087407839252573
+wd: 0.22613517085117024
